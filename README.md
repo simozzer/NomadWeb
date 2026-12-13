@@ -149,3 +149,5 @@ against their bit layouts in tests; try them on a patch you can afford to lose.
 
 Nomad is GPL v2. This port is a derivative work and carries the same licence.
 The original `LICENSE_nomad.txt` applies to the data files and to this port.
+
+An ALG SOFTWARE® project.
